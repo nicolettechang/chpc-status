@@ -11347,3 +11347,4 @@ observed_at_utc,observed_at_sast,status,headline,n_blocks,window_label_hours,n_u
 2026-12-04T13:53:39+00:00,2026-12-04T15:53:39+02:00,unreachable,,,,,,,fetch failed: <urlopen error timed out>
 2026-12-04T14:03:38+00:00,2026-12-04T16:03:38+02:00,unreachable,,,,,,,fetch failed: <urlopen error timed out>
 2026-12-04T14:13:38+00:00,2026-12-04T16:13:38+02:00,unreachable,,,,,,,fetch failed: <urlopen error timed out>
+2026-12-04T14:23:39+00:00,2026-12-04T16:23:39+02:00,unreachable,,,,,,,fetch failed: <urlopen error timed out>
