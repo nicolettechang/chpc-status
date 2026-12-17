@@ -2,8 +2,8 @@
 # Install the Lengau status poller as a macOS LaunchAgent (every 10 min).
 # Only for an always-on Mac that is NOT a clone pushed to GitHub - the
 # GitHub Actions workflow in .github/workflows/poll.yml is the normal poller.
-# Run this once:   bash ~/src/chpc-status/install.sh
-# Remove it with:  bash ~/src/chpc-status/install.sh --uninstall
+# Run this once:   bash ~/code/chpc-tools/chpc-status/install.sh
+# Remove it with:  bash ~/code/chpc-tools/chpc-status/install.sh --uninstall
 
 set -euo pipefail
 

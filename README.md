@@ -171,7 +171,7 @@ In pandas:
 
 ```python
 import pandas as pd
-df = pd.read_csv("~/src/chpc-status/data/lengau_observations.csv",
+df = pd.read_csv("~/code/chpc-tools/chpc-status/data/lengau_observations.csv",
                  parse_dates=["observed_at_utc"])
 df.set_index("observed_at_utc")["status"].eq("up").resample("1D").mean()  # daily uptime
 ```
