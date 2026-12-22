@@ -13990,3 +13990,4 @@ observed_at_utc,observed_at_sast,status,headline,n_blocks,window_label_hours,n_u
 2026-12-22T22:39:33+00:00,2026-12-23T00:39:33+02:00,unreachable,,,,,,,fetch failed: <urlopen error [Errno 104] Connection reset by peer>
 2026-12-22T22:49:33+00:00,2026-12-23T00:49:33+02:00,down,Service Disruption,48,4,0,48,RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR,
 2026-12-22T22:59:34+00:00,2026-12-23T00:59:34+02:00,unreachable,,,,,,,fetch failed: <urlopen error [Errno -5] No address associated with hostname>
+2026-12-22T23:09:34+00:00,2026-12-23T01:09:34+02:00,down,Service Disruption,48,4,0,48,RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR,
