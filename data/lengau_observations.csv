@@ -15552,3 +15552,4 @@ observed_at_utc,observed_at_sast,status,headline,n_blocks,window_label_hours,n_u
 2027-01-02T19:11:24+00:00,2027-01-02T21:11:24+02:00,unreachable,,,,,,,fetch failed: <urlopen error [Errno -3] Temporary failure in name resolution>
 2027-01-02T19:21:24+00:00,2027-01-02T21:21:24+02:00,unreachable,,,,,,,fetch failed: <urlopen error [Errno -3] Temporary failure in name resolution>
 2027-01-02T19:31:23+00:00,2027-01-02T21:31:23+02:00,unreachable,,,,,,,fetch failed: <urlopen error [Errno -3] Temporary failure in name resolution>
+2027-01-02T19:41:24+00:00,2027-01-02T21:41:24+02:00,unreachable,,,,,,,fetch failed: <urlopen error [Errno -3] Temporary failure in name resolution>
